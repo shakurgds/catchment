@@ -1,0 +1,488 @@
+{
+  "catchment_version": "0.1.0",
+  "generated_utc": "2026-12-06T15:58:41+00:00",
+  "reproduce": "catchment forecast --config config/somalia.yaml --run 2026-12-06T00 --start 2026-12-07",
+  "run": "2026-12-06T00:00:00+00:00",
+  "start": "2026-12-07",
+  "days": 7,
+  "utc_offset_hours": 0,
+  "config": {
+    "path": "config/somalia.yaml",
+    "content": {
+      "kicker": "RAINFALL OUTLOOK",
+      "area_name": "SOMALIA",
+      "brand": "UfuqGIS",
+      "style": {},
+      "bbox": [
+        38.0,
+        -2.5,
+        51.5,
+        12.5
+      ],
+      "gfs": {
+        "resolution": "0p25",
+        "base_urls": [
+          "https://noaa-gfs-bdp-pds.s3.amazonaws.com",
+          "https://nomads.ncep.noaa.gov/pub/data/nccf/com/gfs/prod"
+        ],
+        "cycles": [
+          0
+        ]
+      },
+      "period": {
+        "days": 7,
+        "utc_offset_hours": 0
+      },
+      "classes": {
+        "bounds": [
+          0,
+          2,
+          5,
+          10,
+          20,
+          30,
+          40,
+          50,
+          100,
+          150,
+          200,
+          250
+        ],
+        "colours": [
+          "none",
+          "#f3edc9",
+          "#d9e8a8",
+          "#a9d69a",
+          "#72c09c",
+          "#43a6a3",
+          "#2c87a6",
+          "#2d669f",
+          "#3a4790",
+          "#4a2c7c",
+          "#5a1462",
+          "#2e0734"
+        ],
+        "upsample": 5
+      },
+      "sources": {
+        "country": {
+          "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/SOM/ADM0/geoBoundaries-SOM-ADM0_simplified.geojson",
+          "sha256": "ae7cda4305b463a3a75bec0f7c5486a2abe30b88f98022b20d8b70ad7ebf8642"
+        },
+        "regions": {
+          "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/SOM/ADM1/geoBoundaries-SOM-ADM1_simplified.geojson",
+          "sha256": "a3d87cc4bc6f6d32b40862c34efd325ae61fc22c092c81597e8c49c20c681910",
+          "name_field": "shapeName"
+        },
+        "world": {
+          "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+          "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+          "name_field": "ADMIN",
+          "exclude": [
+            "Somalia",
+            "Somaliland"
+          ]
+        },
+        "rivers": {
+          "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson",
+          "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a",
+          "name_field": "name",
+          "names": [
+            "Jubba",
+            "Genale",
+            "Shebele",
+            "Shabeelle"
+          ]
+        }
+      },
+      "basins": {
+        "enabled": true,
+        "required": false,
+        "level": 7,
+        "url": "https://data.hydrosheds.org/file/HydroBASINS/standard/hybas_af_lev07_v1c.zip",
+        "upstream_only": true,
+        "outlets": [
+          {
+            "name": "Juba Basin",
+            "lon": 42.55,
+            "lat": 3.8,
+            "label_lon": 40.6,
+            "label_lat": 5.45
+          },
+          {
+            "name": "Shabelle Basin",
+            "lon": 45.2,
+            "lat": 4.74,
+            "label_lon": 41.9,
+            "label_lat": 7.0
+          }
+        ]
+      },
+      "labels": {
+        "countries": [
+          {
+            "name": "Ethiopia",
+            "lon": 39.8,
+            "lat": 8.2
+          },
+          {
+            "name": "Kenya",
+            "lon": 39.8,
+            "lat": 0.9
+          },
+          {
+            "name": "Djibouti",
+            "lon": 42.4,
+            "lat": 11.75
+          }
+        ],
+        "seas": [
+          {
+            "name": "Gulf of Aden",
+            "lon": 46.8,
+            "lat": 12.0
+          },
+          {
+            "name": "Indian Ocean",
+            "lon": 49.2,
+            "lat": 4.4
+          }
+        ],
+        "region_names": {
+          "Hiiraan": "Hiraan",
+          "Lower Shebelle": "Lower Shabelle",
+          "Middle Shebelle": "Middle Shabelle"
+        },
+        "region_positions": {
+          "Banadir": [
+            45.95,
+            1.8
+          ],
+          "Woqooyi Galbeed": [
+            44.55,
+            10.2
+          ],
+          "Awdal": [
+            43.2,
+            10.55
+          ],
+          "Lower Shabelle": [
+            44.1,
+            1.95
+          ],
+          "Middle Shabelle": [
+            45.65,
+            2.95
+          ],
+          "Lower Juba": [
+            41.85,
+            0.0
+          ],
+          "Gedo": [
+            41.75,
+            2.65
+          ],
+          "Sanaag": [
+            47.95,
+            10.4
+          ],
+          "Nugaal": [
+            48.8,
+            7.95
+          ],
+          "Bakool": [
+            43.45,
+            4.5
+          ],
+          "Middle Juba": [
+            42.2,
+            1.45
+          ],
+          "Togdheer": [
+            45.9,
+            8.95
+          ]
+        },
+        "towns": [
+          {
+            "name": "Boorama",
+            "lon": 43.18,
+            "lat": 9.94
+          },
+          {
+            "name": "Hargeysa",
+            "lon": 44.06,
+            "lat": 9.56
+          },
+          {
+            "name": "Burco",
+            "lon": 45.53,
+            "lat": 9.52
+          },
+          {
+            "name": "Ceerigaabo",
+            "lon": 47.37,
+            "lat": 10.62
+          },
+          {
+            "name": "Bosaaso",
+            "lon": 49.18,
+            "lat": 11.28
+          },
+          {
+            "name": "Laas Caanood",
+            "lon": 47.36,
+            "lat": 8.48
+          },
+          {
+            "name": "Garoowe",
+            "lon": 48.48,
+            "lat": 8.4
+          },
+          {
+            "name": "Gaalkacyo",
+            "lon": 47.43,
+            "lat": 6.77
+          },
+          {
+            "name": "Dhuusamarreeb",
+            "lon": 46.39,
+            "lat": 5.54
+          },
+          {
+            "name": "Belet Weyne",
+            "lon": 45.2,
+            "lat": 4.74
+          },
+          {
+            "name": "Xudur",
+            "lon": 43.89,
+            "lat": 4.12
+          },
+          {
+            "name": "Garbahaarey",
+            "lon": 42.22,
+            "lat": 3.33
+          },
+          {
+            "name": "Baydhabo",
+            "lon": 43.65,
+            "lat": 3.12
+          },
+          {
+            "name": "Jowhar",
+            "lon": 45.5,
+            "lat": 2.78
+          },
+          {
+            "name": "Mogadishu",
+            "lon": 45.34,
+            "lat": 2.04
+          },
+          {
+            "name": "Marka",
+            "lon": 44.77,
+            "lat": 1.71
+          },
+          {
+            "name": "Bu'aale",
+            "lon": 42.58,
+            "lat": 0.85
+          },
+          {
+            "name": "Kismaayo",
+            "lon": 42.54,
+            "lat": -0.36
+          }
+        ],
+        "rivers": [
+          {
+            "name": "Juba",
+            "lon": 42.35,
+            "lat": 2.4
+          },
+          {
+            "name": "Shabelle",
+            "lon": 45.7,
+            "lat": 3.85
+          }
+        ]
+      },
+      "caption": "Somalia rainfall outlook for {week}, mapped by UfuqGIS from the NOAA GFS {cycle} run of {run_date}.\n\nHighest {days}-day totals by region: {wettest}.\n\nThis is computer-model guidance and can shift from one run to the next. For warnings and advisories, follow Somalia's national meteorological and disaster-management authorities.",
+      "hashtags": "#Somalia #Deyr #RainfallOutlook #JubaShabelle #UfuqGIS",
+      "animation": {
+        "gif": true,
+        "mp4": true
+      },
+      "output": {
+        "dpi": 150,
+        "width_in": 9.0
+      }
+    }
+  },
+  "gfs_inputs": [
+    {
+      "forecast_hour": 24,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f024",
+      "file": "cache/gfs/2026120600/apcp_0-024h.grib2",
+      "sha256": "7b66872a8e8b36a568d737e5c68fc14d12a8ad261202034bfab416fd7b7a0c7e"
+    },
+    {
+      "forecast_hour": 48,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f048",
+      "file": "cache/gfs/2026120600/apcp_0-048h.grib2",
+      "sha256": "18ee8af63f5404c46209e2069cb42e3791f65455b81cdf82dcb6b8f21e74386f"
+    },
+    {
+      "forecast_hour": 72,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f072",
+      "file": "cache/gfs/2026120600/apcp_0-072h.grib2",
+      "sha256": "2a140c9fda596df3b065f27768bf36fd8cd53d73097366535c3b25451d7421d3"
+    },
+    {
+      "forecast_hour": 96,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f096",
+      "file": "cache/gfs/2026120600/apcp_0-096h.grib2",
+      "sha256": "449815aa1ad0226910a02840cc6dfb18dc1b9ec8c6cbf751788c005e991fffd3"
+    },
+    {
+      "forecast_hour": 120,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f120",
+      "file": "cache/gfs/2026120600/apcp_0-120h.grib2",
+      "sha256": "58a12bd4b7e987ef90ff916fd5fdf449d498af1281e1ec0ff4191f1aa33ffa59"
+    },
+    {
+      "forecast_hour": 144,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f144",
+      "file": "cache/gfs/2026120600/apcp_0-144h.grib2",
+      "sha256": "ef641b991ce11e332c2d59d5a84a886e7d203f26247a59a8a89eb3ec7f1f478b"
+    },
+    {
+      "forecast_hour": 168,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f168",
+      "file": "cache/gfs/2026120600/apcp_0-168h.grib2",
+      "sha256": "bea129358b8c27b00e5abc63df4972663d795be43292df78e88a0bb9d3e741bc"
+    },
+    {
+      "forecast_hour": 192,
+      "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20261206/00/atmos/gfs.t00z.pgrb2.0p25.f192",
+      "file": "cache/gfs/2026120600/apcp_0-192h.grib2",
+      "sha256": "4b4423e06aa622d8852cefd04782405f7239332cbb266709f12613909ecd63ae"
+    }
+  ],
+  "static_inputs": [
+    {
+      "layer": "country",
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/SOM/ADM0/geoBoundaries-SOM-ADM0_simplified.geojson",
+      "file": "cache/static/geoBoundaries-SOM-ADM0_simplified.geojson",
+      "sha256": "ae7cda4305b463a3a75bec0f7c5486a2abe30b88f98022b20d8b70ad7ebf8642"
+    },
+    {
+      "layer": "regions",
+      "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/SOM/ADM1/geoBoundaries-SOM-ADM1_simplified.geojson",
+      "file": "cache/static/geoBoundaries-SOM-ADM1_simplified.geojson",
+      "sha256": "a3d87cc4bc6f6d32b40862c34efd325ae61fc22c092c81597e8c49c20c681910"
+    },
+    {
+      "layer": "world",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+      "file": "cache/static/ne_10m_admin_0_countries.geojson",
+      "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255"
+    },
+    {
+      "layer": "rivers",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson",
+      "file": "cache/static/ne_10m_rivers_lake_centerlines.geojson",
+      "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
+    }
+  ],
+  "products": [
+    {
+      "key": "2026-12-07",
+      "label": "Monday 7 December 2026",
+      "start_fh": 24,
+      "end_fh": 48,
+      "kind": "daily",
+      "png": "daily_2026-12-07.png"
+    },
+    {
+      "key": "2026-12-08",
+      "label": "Tuesday 8 December 2026",
+      "start_fh": 48,
+      "end_fh": 72,
+      "kind": "daily",
+      "png": "daily_2026-12-08.png"
+    },
+    {
+      "key": "2026-12-09",
+      "label": "Wednesday 9 December 2026",
+      "start_fh": 72,
+      "end_fh": 96,
+      "kind": "daily",
+      "png": "daily_2026-12-09.png"
+    },
+    {
+      "key": "2026-12-10",
+      "label": "Thursday 10 December 2026",
+      "start_fh": 96,
+      "end_fh": 120,
+      "kind": "daily",
+      "png": "daily_2026-12-10.png"
+    },
+    {
+      "key": "2026-12-11",
+      "label": "Friday 11 December 2026",
+      "start_fh": 120,
+      "end_fh": 144,
+      "kind": "daily",
+      "png": "daily_2026-12-11.png"
+    },
+    {
+      "key": "2026-12-12",
+      "label": "Saturday 12 December 2026",
+      "start_fh": 144,
+      "end_fh": 168,
+      "kind": "daily",
+      "png": "daily_2026-12-12.png"
+    },
+    {
+      "key": "2026-12-13",
+      "label": "Sunday 13 December 2026",
+      "start_fh": 168,
+      "end_fh": 192,
+      "kind": "daily",
+      "png": "daily_2026-12-13.png"
+    },
+    {
+      "key": "total_2026-12-07_2026-12-13",
+      "label": "Weekly Total: Monday 7 December to Sunday 13 December 2026",
+      "start_fh": 24,
+      "end_fh": 192,
+      "kind": "weekly",
+      "png": "total_2026-12-07_2026-12-13.png"
+    },
+    {
+      "kind": "overview",
+      "png": "week_overview.png"
+    },
+    {
+      "kind": "animation",
+      "file": "week_animation.gif"
+    },
+    {
+      "kind": "animation",
+      "file": "week_animation.mp4"
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "geopandas": "1.2.0",
+    "shapely": "2.1.2",
+    "pygrib": "2.1.8",
+    "pillow": "12.3.0",
+    "imageio-ffmpeg": "0.6.0"
+  }
+}
